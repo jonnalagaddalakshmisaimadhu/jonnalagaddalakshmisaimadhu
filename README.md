@@ -124,7 +124,7 @@ I'm **Sai Madhu Jonnalagadda**, an **AI & Full-Stack Engineer** based in India f
 - **Machine Learning Intern** — **Cognifyz Technologies** *(Jan 2026 – Feb 2026)*
 - **Web Development Intern** — **Cognifyz Technologies** *(Dec 2025 – Jan 2026)*
 - **Hackathons:** PU Code Hackathon – AgroTech *(Parul University, 2025)* · Bharatiya Antariksh Hackathon *(ISRO, 2024)*
-- **Certifications:** AWS Cloud Practitioner *(2024)* · IBM Artificial Intelligence Certification *(2024)* · HTML Front End Development *(Great Learning, 2023)*
+- **Certifications:** Oracle Certified Foundations Associate – Agentic AI *(Oct 2026)* · AWS Cloud Practitioner *(2024)* · IBM Artificial Intelligence Certification *(2024)* · HTML Front End Development *(Great Learning, 2023)*
 
 ---
 
